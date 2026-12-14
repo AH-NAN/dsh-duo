@@ -1,0 +1,12 @@
+- insert:
+    - id: dsh-duo
+      name: dsh-duo
+      config:
+        restrictMainAgentTools: false
+        duoOnDenyTools:
+          - subagent
+          - subagent_fork
+          - orchestrate
+          - workflow
+          - ralph
+        duoWorkspaces: []
