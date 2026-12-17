@@ -4,6 +4,8 @@
 
 **See the plan early. Talk it through while work continues in the background.**
 
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
 You ask an agent to investigate a failing test. After a long stream of tool calls, you discover it’s halfway through rewriting the module. On the next task, you ask for a rough draft and it wants every formatting decision up front.
 
 Then you have a new idea. Can you explore it without stopping the job or accidentally changing the brief? Can you find out what’s done without reading the entire tool log?
