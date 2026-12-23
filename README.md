@@ -60,6 +60,12 @@ Check your version with `dsh --version`. Duo 1.0 targets DSH 0.2.x starting at 0
 For DSH Web, run the following command and restart the instance.
 
 ```sh
+dsh plugin --profile web add dsh-duo
+```
+
+To install the v1.0.0 release from GitHub instead, run:
+
+```sh
 dsh plugin --profile web add github:AH-NAN/dsh-duo#v1.0.0
 ```
 
