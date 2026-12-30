@@ -53,9 +53,9 @@ Duo prompts subagents to flag milestones, blockers, and key findings as they hap
 
 </details>
 
-## Install v1.1.0
+## Install v1.1.1
 
-Check your version with `dsh --version`. Duo 1.1 targets DSH 0.4.x starting at 0.4.0-rc.2. For DSH 0.2.x, use Duo 1.0.
+Check your version with `dsh --version`. Duo 1.1 targets DSH 0.4.x starting at 0.4.0-rc.1. For DSH 0.2.x, use Duo 1.0.
 
 For DSH Web, run the following command and restart the instance.
 
@@ -63,10 +63,10 @@ For DSH Web, run the following command and restart the instance.
 dsh plugin --profile web add dsh-duo
 ```
 
-To install the v1.1.0 release from GitHub instead, run:
+To install the v1.1.1 release from GitHub instead, run:
 
 ```sh
-dsh plugin --profile web add github:AH-NAN/dsh-duo#v1.1.0
+dsh plugin --profile web add github:AH-NAN/dsh-duo#v1.1.1
 ```
 
 For Desktop, replace `web` with `desktop`. Make sure the CLI and desktop app use the same configuration directory.
