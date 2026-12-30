@@ -55,7 +55,7 @@ Duo 会提示子 Agent 在有重要进展、遇到困难或拿到关键结果时
 
 ## 安装
 
-dsh-duo 1.0.0 面向 DSH 0.2.x（从 0.2.1-rc.2 起）。请先运行 `dsh --version` 核对版本。
+dsh-duo 1.1.0 面向 DSH 0.4.x（从 0.4.0-rc.2 起）。DSH 0.2.x 请使用 1.0.0。请先运行 `dsh --version` 核对版本。
 
 在 DSH Web 中运行以下命令，完成后重启对应的 DSH 实例。
 
@@ -63,10 +63,10 @@ dsh-duo 1.0.0 面向 DSH 0.2.x（从 0.2.1-rc.2 起）。请先运行 `dsh --ver
 dsh plugin --profile web add dsh-duo
 ```
 
-也可以从 GitHub 安装 v1.0.0 发布版本。
+也可以从 GitHub 安装 v1.1.0 发布版本。
 
 ```sh
-dsh plugin --profile web add github:AH-NAN/dsh-duo#v1.0.0
+dsh plugin --profile web add github:AH-NAN/dsh-duo#v1.1.0
 ```
 
 使用桌面版时，将命令中的 `web` 换成 `desktop`，并确认命令行和桌面应用使用同一个配置目录。
